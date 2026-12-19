@@ -38,7 +38,7 @@ Keep identifiers as strings (C001, P001, CL001) and use consistent keys across f
     python -m pip install --upgrade pip
     pip install -r requirements.txt
 
-Copy the eight CSV files into data/raw/.
+Copy the eight CSV files into data/raw/. For a disposable local demonstration, generate synthetic records instead:\n\n    python generate_demo_data.py\n\nThe generator writes five synthetic rows per dataset; it does not represent real policyholders or insurance activity.
 
 ## Run the complete workflow
 
