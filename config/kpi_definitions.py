@@ -1,0 +1,1 @@
+KPI_DEFINITIONS={"Claims received":"Unique claim records","Claim amount":"Sum of submitted claim amounts","Rejection rate":"Rejected claims divided by claims with known latest status","Settlement turnaround":"Settlement date minus claim date in days","Premium collection":"Recorded successful premium payments"}
